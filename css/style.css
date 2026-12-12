@@ -19,5 +19,15 @@ p {
 nav {
     display: flex;
     gap: 20px;
-    justify-content:flex-start
+    justify-content:flex-start;
+}
+nav a {
+    color: var(--cor-superficie);
+    background-color: var(--cor-principal);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+nav a:hover {
+    background-color: var(--cor-texto);
 }
