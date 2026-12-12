@@ -1,11 +1,18 @@
+:root {
+    --cor-principal: #16845B;
+    --cor-fundo: #EAF5EF;
+    --cor-texto: #172B3A;
+    --cor-superficie: #FFFFFF;
+}
+
 body {
-    background-color: #eaf5ef;
+    background-color: var(--cor-fundo);
 }
 
 h1 {
-    color: #16845b;
+    color: var(--cor-principal);
 }
 
 p {
-    color: #172b3a;
+    color: var(--cor-texto);
 }
