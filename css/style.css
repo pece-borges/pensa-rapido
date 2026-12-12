@@ -16,3 +16,8 @@ h1 {
 p {
     color: var(--cor-texto);
 }
+nav {
+    display: flex;
+    gap: 20px;
+    justify-content:flex-start
+}
