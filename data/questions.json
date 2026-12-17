@@ -1,0 +1,36 @@
+{
+    "id": "q-hem-1",
+    "enunciado": "Uma pessoa com um corte profundo no ombro, com hemorragia (sangramento) constante, o que deve ser feito para parar o sangramento?",
+    "alternativas": [
+        {
+            "id": "A",
+            "texto": "Ligar para o 192 e pressionar diretamente o ferimento com gaze ou pano limpo, mantendo a pressão",
+            "correta": true,
+            "explicacao": "A compressão direta é a primeira opção técnica no controle de sangramento externo, e a pressão é mantida até o sangramento parar.",
+            "fonte": { "fonteId": "fonte-samu-2016", "pagina": 155 }
+        },
+        {
+            "id": "B",
+            "texto": "Ligar para o 192 e aplicar um torniquete acima do ferimento",
+            "correta": false,
+            "explicacao": "O torniquete é indicado em membros e só quando o sangramento continua incontrolável depois da compressão direta, que aqui nem foi tentada.",
+            "fonte": { "fonteId": "fonte-samu-2016", "pagina": 157 }
+        },
+        {
+            "id": "C",
+            "texto": "Ligar para o 192 e, quando o pano ficar encharcado, retirá-lo e colocar um limpo",
+            "correta": false,
+            "explicacao": "O curativo encharcado não deve ser retirado. Aplica-se outro por cima, com mais pressão.",
+            "fonte": { "fonteId": "fonte-samu-2016", "pagina": 155 }
+        },
+        {
+            "id": "D",
+            "texto": "Ligar para o 192 e aguardar sem tocar no ferimento, para não contaminá-lo",
+            "correta": false,
+            "explicacao": "Esperar não controla a hemorragia, e a compressão direta é a primeira medida.",
+            "fonte": { "fonteId": "fonte-samu-2016", "pagina": 155 }
+        }
+    ],
+    "objetivoId": "obj-hem-1",
+    "notaRevisao": "Pano limpo no lugar de gaze ou compressa estéril é adaptação para leigos. Acionar o 192 é regra do projeto, não consta no BP8 nem no BP9."
+}
